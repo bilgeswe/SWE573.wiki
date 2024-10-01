@@ -46,4 +46,4 @@ Testing: I've followed tutorials accordingly in order to have a deeper understan
 
 API Test Findings: London Bridge
 
-Using the Wikidata API for London Bridge (Q9258), I retrieved structured data including P625 (coordinates), P1619 (inception), and P84 (architect). The query efficiently fetched historical and architectural details, though some data gaps (e.g., missing attributes) were noted. This test demonstrates the API’s capability for retrieving structured, queryable data for landmark entities. (https://en.m.wikipedia.org/wiki/London_Bridge)
+Using the Wikidata API for London Bridge (Q130206). The query efficiently fetched historical and architectural details, though some data gaps (e.g., missing attributes) were noted. This test demonstrates the API’s capability for retrieving structured, queryable data for landmark entities. (https://en.m.wikipedia.org/wiki/London_Bridge)
