@@ -13,16 +13,16 @@ Git is a distributed version control system that tracks versions of files. It is
 * **Distributed System:** Each developer has a full copy of the project repository, allowing them to work offline and merge their changes later.
 
 ### Fundamental Git Commands:
-1. git init: Initializes a new Git repository.
-2. git status: Displays the current state of the working directory.
-3. git add <file>: Stages changes in a file for the next commit.
-4. git commit -m "message": Commits the staged changes with a descriptive message.
-5. git log: Checks the commit history.
-6. git status: Shows the status of your actions and updates.
-7. git branch X: Creates a new branch called X.
-8. git checkout X: Switches to the X branch.
-9. git push: Pushes the changes from the local repository to the remote one (e.g., GitHub).
-10. git pull: Pulls the latest changes from the remote repository to your local machine.
+1. `git init`: Initializes a new Git repository.
+2. `git status`: Displays the current state of the working directory.
+3. `git add <file>`: Stages changes in a file for the next commit.
+4. `git commit -m "message"`: Commits the staged changes with a descriptive message.
+5. `git log`: Checks the commit history.
+6. `git status`: Shows the status of your actions and updates.
+7. `git branch X`: Creates a new branch called X.
+8. `git checkout X`: Switches to the X branch.
+9. `git push`: Pushes the changes from the local repository to the remote one (e.g., GitHub).
+10. `git pull`: Pulls the latest changes from the remote repository to your local machine.
 
 ### Benefits of Using Git:
 * **Collaboration**
