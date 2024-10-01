@@ -37,7 +37,7 @@ Wikidata is a shared, multilingual knowledge database that anyone can edit. It o
 ### Purpose of Wikidata:
 * **Structured Data:** Wikidata allows for the collection and linking of data about various topics, including people, places, and concepts.
 * **Collaboration:** Like Wikipedia, anyone can contribute and edit Wikidata entries.
-* **Machine-Readable:**The structured format allows easy querying and access via APIs.
+* **Machine-Readable:** The structured format allows easy querying and access via APIs.
 
 ### Using the Wikidata API:
 The Wikidata API allows users to query data from Wikidata and retrieve specific information about different entities.
