@@ -7,10 +7,10 @@ This document summarizes my research on Git as a version control system and Wiki
 Git is a distributed version control system that tracks versions of files. It is often used to control source code by programmers who are developing software collaboratively (Wikipedia). It can also be described as a DAG (Directed Acyclic Graph) based on the way it operates (YT Video: Git For Ages 4 And Up).
 
 ### Key Features of Git:
-**Version Control:** Git tracks changes in your project files and allows you to revert to earlier versions at any time.
-**Branching and Merging:* Developers can work on different parts of a project simultaneously by creating separate branches. Once completed, these branches can be merged back into the main codebase.
-**Unique IDs:** Every commit has its own ID, making each one unique.
-**Distributed System:** Each developer has a full copy of the project repository, allowing them to work offline and merge their changes later.
+* **Version Control:** Git tracks changes in your project files and allows you to revert to earlier versions at any time.
+* **Branching and Merging:** Developers can work on different parts of a project simultaneously by creating separate branches. Once completed, these branches can be merged back into the main codebase.
+* **Unique IDs:** Every commit has its own ID, making each one unique.
+* **Distributed System:** Each developer has a full copy of the project repository, allowing them to work offline and merge their changes later.
 
 ### Fundamental Git Commands:
 1. git init: Initializes a new Git repository.
@@ -35,9 +35,10 @@ Git is a distributed version control system that tracks versions of files. It is
 Wikidata is a shared, multilingual knowledge database that anyone can edit. It operates as an open source of information that platforms like Wikipedia—and anyone else—can freely use. Its public license allows it to be accessible to everyone without restrictions.
 
 ### Purpose of Wikidata:
-Structured Data: Wikidata allows for the collection and linking of data about various topics, including people, places, and concepts.
-**Collaboration: **Like Wikipedia, anyone can contribute and edit Wikidata entries.
-**Machine-Readable: **The structured format allows easy querying and access via APIs.
+* **Structured Data: **Wikidata allows for the collection and linking of data about various topics, including people, places, and concepts.
+* **Collaboration: **Like Wikipedia, anyone can contribute and edit Wikidata entries.
+* **Machine-Readable: **The structured format allows easy querying and access via APIs.
+
 ### Using the Wikidata API:
 The Wikidata API allows users to query data from Wikidata and retrieve specific information about different entities.
 
