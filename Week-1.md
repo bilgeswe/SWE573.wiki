@@ -15,18 +15,16 @@ Unique ID'S: Every commit has it's own ID making them unique.
 Distributed System: Each developer has a full copy of the project repository, allowing them to work offline and merge their changes later.
 
 ### Fundamental Git Commands:
-git init: Initializes a new Git repository.
-git status: Displays the current state of the working directory.
-git add <file>: Stages changes in a file for the next commit.
-git commit -m "message": Commits the staged changes with a descriptive message.
-git log: checks what is going on
-git status: Shows the status of your actions and updates
-git branch X: Creates a new branch that's called X
-git checkout X: Switches to X  branch once committed
-git push: Pushes the changes from the local repository to the remote one (e.g., GitHub).
-git pull: Pulls the latest changes from the remote repository to your local machine.
+1. git init: Initializes a new Git repository.
+2. git status: Displays the current state of the working directory.
+3. git add <file>: Stages changes in a file for the next commit.
+4. git commit -m "message": Commits the staged changes with a descriptive message.
+5. git log: checks what is going on
+6. git status: Shows the status of your actions and updates
+7. git branch X: Creates a new branch that's called X
+8. git checkout X: Switches to X  branch once committed
+9. git push: Pushes the changes from the local repository to the remote one (e.g., GitHub).
+10. git pull: Pulls the latest changes from the remote repository to your local machine.
 
 ### Benefits of Using Git 
-1. Collaboration
-2. History Tracking
-3. Branching
+Collaboration, history tracking & branching
