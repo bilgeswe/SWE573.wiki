@@ -22,32 +22,32 @@ Alyssa realized that she wasn’t the only one dealing with mysterious objects. 
 
 ## Gathering Software Requirements
 
-### 1. User Registration and Profiles:
+### 1. User Registration and Profiles
 Alyssa would need a user account on the forum where she could upload images and provide descriptions of her objects, as well as engage with replies.
 
-### 2. Media Upload Capabilities:
+### 2. Media Upload Capabilities
 The ability to upload images (like the token photo) along with descriptions, which would allow users to share rare or mysterious items they need help identifying.
 
-### 3. Categorized Discussions:
+### 3. Categorized Discussions
 Forums should be categorized, perhaps with sections like “Mysterious Finds,” “Vintage Objects,” or “Local Memorabilia,” so users can post in the relevant spaces to attract the right audience.
 
-### 4. Search Functionality:
+### 4. Search Functionality
 Alyssa and others should be able to search through existing threads and posts to find related objects, like the tokens from "Grinder's Playground," instead of posting new topics each time.
 
-### 5. Community Voting/Verification System:
+### 5. Community Voting/Verification System
 A voting or verification system where the community can upvote helpful responses, or mark certain answers as credible, would help guide people like Alyssa to the most likely explanation of her find.
 
-### 6. Direct Messaging:
+### 6. Direct Messaging
 A direct messaging feature for users to connect on specific theories or trades related to objects. Without sharing it with everyone on the forum.
 
-### 7. Object Tagging:
+### 7. Object Tagging
 Tags related to the type of object, location, or other attributes, to organize and cross-reference similar objects. Hashtags might be useful.
 
-### 8. Expert Subsections:
+### 8. Expert Subsections
 Sub-forums or expert sections where more experienced users or even professionals can chime in on rare or hard-to-identify items.
 
-### 9. Data Archiving:
+### 9. Data Archiving
 A backend capable of storing historical and rare data, so users can continue to access posts that may date back years, particularly for objects with historical significance.
 
-### 10. Notification System:
+### 10. Notification System
 Alyssa could receive notifications when someone replies to her post or offers a potential solution, ensuring she remains engaged.
