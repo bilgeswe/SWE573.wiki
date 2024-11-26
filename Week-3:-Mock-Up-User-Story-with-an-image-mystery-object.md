@@ -54,7 +54,7 @@ A backend capable of storing historical and rare data, so users can continue to 
 ### 10. Notification System
 Alyssa could receive notifications when someone replies to her post or offers a potential solution, ensuring she remains engaged.
 
-# Course Notes: 
+# Course Notes
 ## Mystery Object Webpage Requirements(Rough)
 ### Class Discussion
 - Description (Asker): vague, precise attributes of the object
