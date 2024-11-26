@@ -112,4 +112,4 @@ Alyssa could receive notifications when someone replies to her post or offers a 
 
 # Weekly mission for W4:
 [Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
-Select the framework and programming language to use, before moving forward.
+[Select the framework and programming language to use, before moving forward.](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Using-Virtual-Environment#weekly-mission-from-w3)
