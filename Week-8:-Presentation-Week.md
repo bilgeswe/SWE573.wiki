@@ -10,7 +10,7 @@ The deployment stages are done in most projects.
 3. Deploying the webpage.
 4. Creating posts and having a semi-demo to be presented until here
 
-## Notes from the class discussion:
+## Notes from the class discussion
 1. The scenarios must be realistic, don't just fill in "asffjlalgk" random posts.
 2. Comments should be functional, in some cases of our projects they aren't.
 3. Uploading video is supported in one project, while not in others, this is a functional extension. But not a requirement.
