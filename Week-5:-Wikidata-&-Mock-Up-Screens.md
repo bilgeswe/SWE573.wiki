@@ -19,7 +19,7 @@ Prototyping
 Go live
 
 # Weekly mission for W7:
-[Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5)
+[Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5) <br/>
 note: week 6 is a national holiday
 
 ## Issues Created/Updated
