@@ -17,11 +17,11 @@ Wireframing
 Mockup
 Prototyping
 Go live
-# Weekly mission:
-Create mock up screens
 
-# Weekly mission for W6:
-Create mock up screens
+# Weekly mission for W7:
+[Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5)
+note: week 6 is a national holiday
 
 ## Issues Created/Updated
+[Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)
 [Create Mock Ups #7](https://github.com/bilgeswe/SWE573/issues/7)
