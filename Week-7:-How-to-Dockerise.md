@@ -9,4 +9,5 @@ It's worth noting that when people talk about Docker, they are usually referring
 
 source: https://www.ibm.com/topics/docker
 
-Weekly mission: Implement docker into your solution.
+# Weekly mission: 
+Implement docker into your solution.
