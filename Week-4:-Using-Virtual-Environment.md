@@ -1,7 +1,6 @@
 # Weekly mission from W3:
 [Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
-Select the framework and programming language to use, before moving forward: Django-python are selected.
-
+[Select the framework and programming language to use, before moving forward: Django-python are selected.](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Using-Virtual-Environment#weekly-mission-from-w3)
 # Course notes
 "The user needs to provide a query term, it should be named like this."
 
