@@ -56,4 +56,4 @@ Alyssa could receive notifications when someone replies to her post or offers a 
 [Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
 
 # Weekly mission for W4:
--
+[Week4](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Fist-Stage-Requirements-Discussion)
