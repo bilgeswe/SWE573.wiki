@@ -1,4 +1,4 @@
-# Weekly mission from W2:
+# Weekly mission from W2
 [Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object#weekly-mission-from-w2)
 ## Finding an object
 
@@ -110,7 +110,7 @@ Alyssa could receive notifications when someone replies to her post or offers a 
 - You can use java or **python → django.**
 - PostSQL or MySQL for database.
 
-# Weekly mission for W4:
+# Weekly mission for W4
 [Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
 [Select the framework and programming language to use, before moving forward.](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Using-Virtual-Environment#weekly-mission-from-w3)
 
