@@ -48,9 +48,8 @@ API Test Findings: London Bridge
 
 Using the Wikidata API for London Bridge (Q130206). The query efficiently fetched historical and architectural details, though some data gaps (e.g., missing attributes) were noted. This test demonstrates the API’s capability for retrieving structured, queryable data for landmark entities. (https://en.m.wikipedia.org/wiki/London_Bridge)
 
-# Weekly mission from W2: 
-Assignment: Create a git repo and search Wikidata API.
-<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
+# Weekly mission from W1: 
+[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
 
 # Weekly mission for W3: 
-Create a mock up story until W3.
+[Create a mock up story until W3](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
