@@ -1,4 +1,7 @@
-# Class notes
+# Weekly Mission from W3:
+In-class discussion
+
+# Course notes
 "The user needs to provide a query term, it should be named like this."
 
 ## Why VENV?
