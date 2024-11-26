@@ -48,7 +48,7 @@
 7.3. The system must prevent deletion of posts with active discussions or valuable content.<br>
 
 # 8. Additional Functionalities
-8.1. Posts must contain fields for unique object attributes, such as material, size, color, texture, location found, and time period.
-8.2. Sensory attributes like smell, taste, and texture must be included if applicable.
-8.3. Users should be able to mark posts with status tags like "Solved" or "Unsolved".
+8.1. Posts must contain fields for unique object attributes, such as material, size, color, texture, location found, and time period.<br>
+8.2. Sensory attributes like smell, taste, and texture must be included if applicable.<br>
+8.3. Users should be able to mark posts with status tags like "Solved" or "Unsolved".<br>
 8.4. Password recovery and logout functionalities must be implemented.
