@@ -1,6 +1,8 @@
 # Weekly mission from W5
-## First Stage Mock Up screens: 
-Mock Up Screen that is implemented:
+## Create First Stage Mock Up Screens
+[Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)
+
+Mock Up Screen that is implemented this week:
 http://127.0.0.1:8000/admin/login/?next=/admin/register
 <img width="677" alt="Ekran Resmi 2024-10-22 19 12 16" src="https://github.com/user-attachments/assets/b5cf88cf-6017-4d40-86c2-c5e9fe81debb">
 
