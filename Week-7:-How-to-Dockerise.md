@@ -27,3 +27,4 @@ Implement docker into your solution.
 
 ## Issues Created/Updated
 [The Missing Requirements #8](https://github.com/bilgeswe/SWE573/issues/8)
+[Dockerize your solutions #12](https://github.com/bilgeswe/SWE573/issues/12)
