@@ -1,5 +1,5 @@
 # Weekly mission from W7
-## Deployment of the project with presentations
+[Deployment of the project with presentations](https://github.com/bilgeswe/SWE573/wiki/Week-8:-Presentation-Week#weekly-mission-from-w7)
 
 # Course Notes:
 The deployment stages are done in most projects. 
