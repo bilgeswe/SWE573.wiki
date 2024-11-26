@@ -1,6 +1,7 @@
 # Weekly mission from W5
 ## Create First Stage Mock Up Screens
-[Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)
+[Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)<br/>
+[Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5) <br/>
 
 Mock Up Screen that is implemented this week:
 http://127.0.0.1:8000/admin/login/?next=/admin/register
@@ -27,4 +28,3 @@ source: https://www.ibm.com/topics/docker
 
 ## Issues Created/Updated
 [The Missing Requirements #8](https://github.com/bilgeswe/SWE573/issues/8) <br/>
-[Dockerize your solutions #12](https://github.com/bilgeswe/SWE573/issues/12)
