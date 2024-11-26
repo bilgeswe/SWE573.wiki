@@ -82,8 +82,3 @@ The topic of the project: Distinction of an object, extra information to describ
 
 # Weekly mission for W3: 
 [Create a mock up story until W3](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
-
-## Issues Created
-[Customize Issue labels #1](https://github.com/bilgeswe/SWE573/issues/1) <br/>
-[Research on Git #2](https://github.com/bilgeswe/SWE573/issues/2) <br/>
-[Explore Wikidata #3](https://github.com/bilgeswe/SWE573/issues/3)
