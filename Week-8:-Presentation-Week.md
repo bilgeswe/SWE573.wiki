@@ -1,15 +1,19 @@
+# Weekly mission from W7
+Deployment of the project with presentations
+
+# Course Notes:
 The deployment stages are done in most projects. 
 
-# Parts to finish up until here
+## Parts to finish up until here
 1. Finishing the requirements for the webpage
 2. Dockerising the solution
 3. Deploying the webpage.
 4. Creating posts and having a semi-demo to be presented until here
 
-# Notes from the class discussion:
+## Notes from the class discussion:
 1. The scenarios must be realistic, don't just fill in "asffjlalgk" random posts.
 2. Comments should be functional, in some cases of our projects they aren't.
 3. Uploading video is supported in one project, while not in others, this is a functional extension. But not a requirement.
 
-# Weekly mission: 
+# Weekly mission for W10: 
 Finish the requirements that were not implemented.
