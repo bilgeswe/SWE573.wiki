@@ -55,6 +55,6 @@ Alyssa could receive notifications when someone replies to her post or offers a 
 # Weekly mission from W2:
 <br/>
 [Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
-<br/>
+
 # Weekly mission for W4:
 -
