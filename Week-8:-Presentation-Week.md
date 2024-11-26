@@ -1,5 +1,5 @@
 # Weekly mission from W7
-Deployment of the project with presentations
+## Deployment of the project with presentations
 
 # Course Notes:
 The deployment stages are done in most projects. 
@@ -15,5 +15,8 @@ The deployment stages are done in most projects.
 2. Comments should be functional, in some cases of our projects they aren't.
 3. Uploading video is supported in one project, while not in others, this is a functional extension. But not a requirement.
 
-# Weekly mission for W10: 
+# Weekly mission for W10
 Finish the requirements that were not implemented.
+
+## Issues Created
+[Initial Setups and Database #9](https://github.com/bilgeswe/SWE573/issues/9)
