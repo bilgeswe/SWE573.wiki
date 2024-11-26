@@ -53,7 +53,6 @@ A backend capable of storing historical and rare data, so users can continue to 
 Alyssa could receive notifications when someone replies to her post or offers a potential solution, ensuring she remains engaged.
 
 # Weekly mission from W2:
-<br/>
 [Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
 
 # Weekly mission for W4:
