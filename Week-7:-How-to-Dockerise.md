@@ -23,7 +23,7 @@ It's worth noting that when people talk about Docker, they are usually referring
 source: https://www.ibm.com/topics/docker
 
 # Weekly mission for W8
-Implement docker into your solution.
+[Deployment of the project with presentations](https://github.com/bilgeswe/SWE573/wiki/Week-8:-Presentation-Week#weekly-mission-from-w7)
 
 ## Issues Created/Updated
 [The Missing Requirements #8](https://github.com/bilgeswe/SWE573/issues/8) <br/>
