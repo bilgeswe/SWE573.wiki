@@ -1,4 +1,4 @@
-# Weekly mission for W2:
+# Weekly mission for W2
 [Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)
 
 ## Issues Created
