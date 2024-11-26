@@ -1,4 +1,4 @@
-# Weekly mission from W6
+# Weekly mission from W5
 ## First Stage Mock Up screens: 
 Mock Up Screen that is implemented:
 http://127.0.0.1:8000/admin/login/?next=/admin/register
