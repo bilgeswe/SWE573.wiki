@@ -1,12 +1,12 @@
 # Weekly mission from W4: 
-Impement Wikidata for tags.
+[Impement Wikidata for tags](https://github.com/bilgeswe/SWE573/wiki/Week-5:-Wikidata-&-Mock-Up-Screens#weekly-mission-from-w4)
 
-Course 
-# Using WikiData
-## A requirement clarification
+# Course Notes
+## Using WikiData
+### A requirement clarification
 If there is a tag in wikidata, use it. I am looking for a student but I found a human. The human tag can be used. Or more than one tag can be used.
 
-# Mock up screens
+## Mock up screens
 Where do mockups come into the web design process?
 In terms of stages, mockups come at roughly the midpoint of the web design process. In terms of time, they’re still in the early stages of [design](https://cliquestudios.com/what-is-web-design/).
 
@@ -18,6 +18,9 @@ Mockup
 Prototyping
 Go live
 # Weekly mission:
+Create mock up screens
+
+# Weekly mission for W6:
 Create mock up screens
 
 ## Issues Created/Updated
