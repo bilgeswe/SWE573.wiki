@@ -9,7 +9,7 @@ It's worth noting that when people talk about Docker, they are usually referring
 
 source: https://www.ibm.com/topics/docker
 
-# Weekly mission from w6:
+# Weekly mission from W6:
 ## First Stage Mock Up screens: 
 Mock Up Screen that is implemented:
 http://127.0.0.1:8000/admin/login/?next=/admin/register
@@ -19,5 +19,5 @@ A feed screen that is called founder will be implemented, and this is the idea.
 In this project side, a figma file was used
 <img width="668" alt="Ekran Resmi 2024-10-22 19 33 32" src="https://github.com/user-attachments/assets/83acf1a2-799a-4748-a3b3-b5c508e2cb83">
 
-# Weekly mission for w8:
+# Weekly mission for W8:
 Implement docker into your solution.
