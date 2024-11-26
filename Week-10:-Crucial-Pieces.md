@@ -1,3 +1,6 @@
+# Weekly mission for W10
+Implement Unit Tests
+
 # Course Notes
 ## Crucial Pieces 
 Before Next MilestoneBefore milestone: Prioritize show stoppers.<br/>
@@ -58,3 +61,14 @@ Image:
 The weight: 
 
 Condition:
+
+# Weekly mission for W11
+Implement Unit Tests <br/>
+Create a priority list, give a checklist: what should you pay attention to, what is my intention, where do I see myself <br/>
+Work with expressivity, update attributes accordingly.
+
+## Issues created
+[Add milestones to your repository #13](https://github.com/bilgeswe/SWE573/issues/13)
+[Create Priority List #14](https://github.com/bilgeswe/SWE573/issues/14)
+[Merge Branches #15](https://github.com/bilgeswe/SWE573/issues/15)
+[Create comments #16](https://github.com/bilgeswe/SWE573/issues/16)
