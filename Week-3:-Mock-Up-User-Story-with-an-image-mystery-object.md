@@ -1,5 +1,5 @@
 # Weekly mission from W2:
-[Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
+[Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object#weekly-mission-from-w2)
 ## Finding an object
 
 ![vukmfnz5vftd1](https://github.com/user-attachments/assets/dcadd332-9421-4bc4-a876-ee08aa88f0b4)
