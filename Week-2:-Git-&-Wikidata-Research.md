@@ -1,5 +1,8 @@
-# Git & Wikidata Research
-## Git Research
+# Weekly mission from W1: 
+[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
+
+## Git & Wikidata Research
+### Git Research
 SWE 573 - Week 1- Bilge Akpulat
 This document summarizes my research on Git as a version control system and Wikidata as a structured data platform. It provides an overview of each tool, how they function, and insights gained from the research.
 
@@ -29,7 +32,7 @@ Git is a distributed version control system that tracks versions of files. It is
 * **History Tracking**
 * **Branching**
 
-## Wikidata Research
+### Wikidata Research
 
 ### What is Wikidata?
 Wikidata is a shared, multilingual knowledge database that anyone can edit. It operates as an open source of information that platforms like Wikipedia—and anyone else—can freely use. Its public license allows it to be accessible to everyone without restrictions.
@@ -48,8 +51,34 @@ API Test Findings: London Bridge
 
 Using the Wikidata API for London Bridge (Q130206). The query efficiently fetched historical and architectural details, though some data gaps (e.g., missing attributes) were noted. This test demonstrates the API’s capability for retrieving structured, queryable data for landmark entities. (https://en.m.wikipedia.org/wiki/London_Bridge)
 
-# Weekly mission from W1: 
-[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
+# Course Notes
+## Wiki Syntax
+## Issue Management
+## Labeling the issues
+## Documentation
+## Version Management
+## Revisions
+
+1. Be specific with your issues and why have you’ve closed them. As well as adding a summary to the end of the closed issues.
+2. Use markdown language in your wikis. For example, use <> for codes.
+3. Fetching Data can be an example: use code for your example and understand the py code and using
+
+Wikidata is so that computers have an idea.<br/>
+The topic of the project: Distinction of an object, extra information to describe an object that humans at one point of time have used. A forum, domain specific, semantic tags to describe: regions,  Trying to understand the relation with humans of the object, much like a subreddit. A webpage that is community specialized.<br/>
+
+## This weeks topic: 
+1. Requirement Elicitation and Requirement Specification
+2. Some examples of some properties.
+3. Questions that are generated to start the project
+4. Some scenario and some mock-up
+5. Sketch the idea
+6. Post specific to the “What is this object guys :)”
+7. Use example cases. This might help a lot.
+
+## What are the next steps
+1. Write requirements
+2. Write a scenario
+3. Use wiki context.
 
 # Weekly mission for W3: 
 [Create a mock up story until W3](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
