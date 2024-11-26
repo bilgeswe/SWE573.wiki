@@ -1,6 +1,3 @@
-# Weekly mission for W2
-[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)
-
 # Course Notes
 ## What are Requriements?
 What is Software Requirements?
@@ -15,6 +12,9 @@ Software Requirements are mainly classified into three types:
 - Domain requirements
 
 [resource](https://www.geeksforgeeks.org/software-engineering-classification-of-software-requirements/)
+
+# Weekly mission for W2
+[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)
 
 ## Issues Created
 [Customize Issue labels #1](https://github.com/bilgeswe/SWE573/issues/1) <br/>
