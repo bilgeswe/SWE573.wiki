@@ -1,3 +1,7 @@
+# Weekly mission from W4: 
+Impement Wikidata for tags.
+
+Course 
 # Using WikiData
 ## A requirement clarification
 If there is a tag in wikidata, use it. I am looking for a student but I found a human. The human tag can be used. Or more than one tag can be used.
@@ -16,5 +20,5 @@ Go live
 # Weekly mission:
 Create mock up screens
 
-## Issues Created
+## Issues Created/Updated
 [Create Mock Ups #7](https://github.com/bilgeswe/SWE573/issues/7)
