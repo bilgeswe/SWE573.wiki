@@ -111,4 +111,5 @@ Alyssa could receive notifications when someone replies to her post or offers a 
 - PostSQL or MySQL for database.
 
 # Weekly mission for W4:
-In-class discussion
+[Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
+Select the framework and programming language to use, before moving forward.
