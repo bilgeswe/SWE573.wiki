@@ -1,4 +1,4 @@
-# Weekly mission from W6:
+# Weekly mission from W6
 ## First Stage Mock Up screens: 
 Mock Up Screen that is implemented:
 http://127.0.0.1:8000/admin/login/?next=/admin/register
@@ -20,7 +20,7 @@ It's worth noting that when people talk about Docker, they are usually referring
 
 source: https://www.ibm.com/topics/docker
 
-# Weekly mission for W8:
+# Weekly mission for W8
 Implement docker into your solution.
 
 ## Issues Created/Updated
