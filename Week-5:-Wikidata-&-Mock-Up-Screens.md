@@ -1,0 +1,17 @@
+# Using WikiData
+## A requirement clarification
+If there is a tag in wikidata, use it. I am looking for a student but I found a human. The human tag can be used. Or more than one tag can be used.
+
+## Mock up screens
+Where do mockups come into the web design process?
+In terms of stages, mockups come at roughly the midpoint of the web design process. In terms of time, they’re still in the early stages of [design](https://cliquestudios.com/what-is-web-design/).
+
+A loose design process looks like this:
+
+Ideation
+Wireframing
+Mockup
+Prototyping
+Go live
+# Weekly mission:
+Create mock up screens
