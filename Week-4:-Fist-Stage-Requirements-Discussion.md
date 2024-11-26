@@ -55,7 +55,7 @@
 - PostSQL or MySQL for database.
 
 # Weekly Mission from W3:
-Requirements Gathering(inclass)
+[Requirements gathering, inclass](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Fist-Stage-Requirements-Discussion)
 
 # Weekly Mission for W5:
 [Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
