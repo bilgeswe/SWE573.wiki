@@ -1,5 +1,6 @@
 # Weekly mission from W1: 
-[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
+[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research#weekly-mission-from-w1)
+<img width="505" alt="Ekran Resmi 2024-11-26 15 55 08" src="https://github.com/user-attachments/assets/b21c8a37-eea7-41c7-8eb0-486565960dfc">
 
 ## Git & Wikidata Research
 ### Git Research
