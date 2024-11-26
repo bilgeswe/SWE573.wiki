@@ -15,3 +15,6 @@ Prototyping
 Go live
 # Weekly mission:
 Create mock up screens
+
+## Issues Created
+[Create Mock Ups #7](https://github.com/bilgeswe/SWE573/issues/7)
