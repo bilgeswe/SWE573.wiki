@@ -26,5 +26,5 @@ source: https://www.ibm.com/topics/docker
 Implement docker into your solution.
 
 ## Issues Created/Updated
-[The Missing Requirements #8](https://github.com/bilgeswe/SWE573/issues/8)
+[The Missing Requirements #8](https://github.com/bilgeswe/SWE573/issues/8) <br/>
 [Dockerize your solutions #12](https://github.com/bilgeswe/SWE573/issues/12)
