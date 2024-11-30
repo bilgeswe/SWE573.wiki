@@ -1,5 +1,5 @@
 # Weekly mission from W3
-[Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
+[Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/5.-Requirements) <br/>
 [Select the framework and programming language to use, before moving forward:](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Using-Virtual-Environment#weekly-mission-from-w3) Django-python are selected.
 
 # Course Notes
