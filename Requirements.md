@@ -31,7 +31,7 @@
 4.3. Incentives must be provided for quality contributions, such as awarding "Top Contributor" badges based on the relevance and quality of input.<br>
 
 # 5. Search and Filtering Requirements
-5.1. A universal search bar must be accessible from every page on the site.<br>
+5.1. A search bar must be accessible.<br>
 5.2. Searches must support advanced filtering by tags, attributes, dates, and other relevant criteria.<br>
 5.3. Posts, attributes, and tags must be fully searchable for easy discovery of content.<br>
 
