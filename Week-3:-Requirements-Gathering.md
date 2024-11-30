@@ -1,5 +1,5 @@
 # Weekly mission from W2
-[Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object#weekly-mission-from-w2)<br/><br/>
+[Mock up user story with an image/mystery object](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Requirements-Gathering#weekly-mission-from-w2)<br/><br/>
 Research & Creative Story: [4. Mystery Object Finding & Mock Up Story Creation](https://github.com/bilgeswe/SWE573/wiki/4.-Mystery-Object-Finding-&-Mock-Up-Story-Creation)<br/>
 
 # Course Notes
