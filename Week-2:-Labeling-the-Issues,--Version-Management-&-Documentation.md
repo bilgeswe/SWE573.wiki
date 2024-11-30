@@ -44,6 +44,6 @@ The topic of the project: Distinction of an object, extra information to describ
 3. Use wiki context.
 
 # Weekly mission for W3
-[Create a mock up story until W3](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Mock-Up-User-Story-with-an-image-mystery-object)
+[Create a mock up story until W3](https://github.com/bilgeswe/SWE573/wiki/Week-3:-Requirements-Gathering#weekly-mission-from-w2)
 ## Issues Created
 [Find a rare object, write a mock up story, and proceed to take requirements according to the story. #5](https://github.com/bilgeswe/SWE573/issues/5)
