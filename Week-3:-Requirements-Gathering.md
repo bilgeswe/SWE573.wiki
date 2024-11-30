@@ -59,7 +59,6 @@ Research & Creative Story: [4. Mystery Object Finding & Mock Up Story Creation](
 - PostSQL or MySQL for database.
 
 # Weekly mission for W4
-[Elicitate the requirements](https://github.com/bilgeswe/SWE573/wiki/Requirements) <br/>
 [Select the framework and programming language to use, before moving forward.](https://github.com/bilgeswe/SWE573/wiki/Week-4:-Using-Virtual-Environment#weekly-mission-from-w3)
 
 ## Issues Created
