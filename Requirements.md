@@ -22,7 +22,7 @@
 3.2.3. A description written by the user (mandatory).<br>
 3.2.4. Attributes such as material, size, color, texture, location found, and other relevant details.<br>
 3.3. Tags are obtained directly from Wikidata.<br>
-3.4. Users can manually add infinite tags to their posts by choosing from existing tags or creating new ones.<br>
+3.4. Users can manually add infinite tags to their posts by choosing from existing tags obtained from wikidata.<br>
 3.5. Posts must follow a chronological order and appear on the homepage after creation.<br>
 
 # 4. Commenting and Interaction Requirements
