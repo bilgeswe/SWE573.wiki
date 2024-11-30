@@ -37,9 +37,8 @@
 
 # 6. Navigation and User Interface Requirements
 6.1. A homepage must display all recent posts in chronological order.<br>
-6.2. A feed page is required to organize posts chronologically or by categories.<br>
-6.3. After creating a post, the user must be redirected to the homepage.<br>
-6.4. A "Categories" page must organize posts by tags and attributes.<br>
+6.2. After creating a post, the user must be redirected to the homepage.<br>
+6.3. A "Categories" page must organize posts by tags and attributes.<br>
 
 # 7. Administrative and Security Requirements
 7.1. Admins must have access to monitor anonymous user activity and identify contributors.<br>
