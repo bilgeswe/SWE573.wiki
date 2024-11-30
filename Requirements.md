@@ -6,7 +6,7 @@
 1.5. Posts must be marked as "**Solved**" or "**Unsolved**" to indicate their status.<br>
 
 # 2. User Account Requirements
-2.1. Users must sign up or log in to create posts and access certain features like commenting.<br>
+2.1. Users must sign up or log in to create posts.<br>
 2.2. Users can choose to comment anonymously without logging in; however, site administrators will be able to identify them.<br>
 2.3. Profiles are created upon user signup and include:<br>
 2.3.1. Required fields: username, email, and preferred name.<br>
