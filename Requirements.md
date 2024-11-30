@@ -33,7 +33,7 @@
 # 5. Search and Filtering Requirements
 5.1. A search bar must be accessible.<br>
 5.2. Searches must support advanced filtering by tags, attributes, dates, and other relevant criteria.<br>
-5.3. Posts, attributes, and tags must be fully searchable for easy discovery of content.<br>
+5.3. Post titles, attributes, and tags must be fully searchable for easy discovery of content.<br>
 
 # 6. Navigation and User Interface Requirements
 6.1. A homepage must display all recent posts in chronological order.<br>
