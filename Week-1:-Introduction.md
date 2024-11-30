@@ -14,7 +14,7 @@ Software Requirements are mainly classified into three types:
 [resource](https://www.geeksforgeeks.org/software-engineering-classification-of-software-requirements/)
 
 # Weekly mission for W2
-[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research)<br/>
+[Assignment: Create a git repo and Research Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Labeling-the-Issues,--Version-Management-&-Documentation#weekly-mission-from-w1)<br/>
 
 ## Issues Created
 [Customize Issue labels #1](https://github.com/bilgeswe/SWE573/issues/1) <br/>
