@@ -68,7 +68,17 @@ Create a priority list, give a checklist: what should you pay attention to, what
 Work with expressivity, update attributes accordingly.
 
 ## Issues created
-[Add milestones to your repository #13](https://github.com/bilgeswe/SWE573/issues/13)
-[Create Priority List #14](https://github.com/bilgeswe/SWE573/issues/14)
-[Merge Branches #15](https://github.com/bilgeswe/SWE573/issues/15)
-[Create comments #16](https://github.com/bilgeswe/SWE573/issues/16)
+[Add milestones to your repository #13](https://github.com/bilgeswe/SWE573/issues/13)<br/>
+[Create Priority List #14](https://github.com/bilgeswe/SWE573/issues/14)<br/>
+[Merge Branches #15](https://github.com/bilgeswe/SWE573/issues/15)<br/>
+[Create comments #16](https://github.com/bilgeswe/SWE573/issues/16)<br/>
+
+The requirements are divided into pages relative to them. Here's their current links:<br/>
+[1. General Requirements Current Status #17](https://github.com/bilgeswe/SWE573/issues/17)<br/>
+[2. User Account Requirements Current Status #18 ](https://github.com/bilgeswe/SWE573/issues/18)<br/>
+[3. Post Requirements Current Status #19 ](https://github.com/bilgeswe/SWE573/issues/19)<br/>
+[4. Commenting and Interaction Requirements Current Status #20](https://github.com/bilgeswe/SWE573/issues/20)<br/>
+[5. Search and Filtering Requirements #21](https://github.com/bilgeswe/SWE573/issues/21)<br/>
+[6. Navigation and User Interface Requirements Current Status #22](https://github.com/bilgeswe/SWE573/issues/22)<br/>
+[7. Administrative and Security Requirements Current Status #23 ](https://github.com/bilgeswe/SWE573/issues/23)<br/>
+[8. Additional Functionalities Current Status #24 ](https://github.com/bilgeswe/SWE573/issues/24)<br/>
