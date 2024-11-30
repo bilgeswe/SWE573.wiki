@@ -1,5 +1,5 @@
 # Weekly mission from W1
-[Assignment: Create a git repo and Research Git Commands & Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Git-&-Wikidata-Research#weekly-mission-from-w1)<br/>
+[Assignment: Create a git repo and Research Git Commands & Wikidata API](https://github.com/bilgeswe/SWE573/wiki/Week-2:-Labeling-the-Issues,--Version-Management-&-Documentation#weekly-mission-from-w1)<br/>
 Git Research: [Git](https://github.com/bilgeswe/SWE573/wiki/2.-Git)<br/>
 Wikidata Research: [Wikidata](https://github.com/bilgeswe/SWE573/wiki/3.-Wikidata)
 
