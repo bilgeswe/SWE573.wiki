@@ -26,10 +26,9 @@
 3.5. Posts must follow a chronological order and appear on the homepage after creation.<br>
 
 # 4. Commenting and Interaction Requirements
-4.1. Comments are threaded and allow nested replies (Reddit-style).<br>
-4.2. Users can ask follow-up questions or provide additional answers within the comments.<br>
-4.3. Comments can include tags to enhance searchability.<br>
-4.4. Incentives must be provided for quality contributions, such as awarding "Top Contributor" badges based on the relevance and quality of input.<br>
+4.1. Users can ask follow-up questions or provide additional answers within the comments.<br>
+4.2. Comments can include tags to enhance searchability.<br>
+4.3. Incentives must be provided for quality contributions, such as awarding "Top Contributor" badges based on the relevance and quality of input.<br>
 
 # 5. Search and Filtering Requirements
 5.1. A universal search bar must be accessible from every page on the site.<br>
@@ -43,9 +42,8 @@
 6.4. A "Categories" page must organize posts by tags and attributes.<br>
 
 # 7. Administrative and Security Requirements
-7.1. An administrative panel must provide oversight and moderation tools.<br>
-7.2. Admins must have access to monitor anonymous user activity and identify contributors.<br>
-7.3. The system must prevent deletion of posts with active discussions or valuable content.<br>
+7.1. Admins must have access to monitor anonymous user activity and identify contributors.<br>
+7.2. The system must prevent deletion of posts with active discussions or valuable content.<br>
 
 # 8. Additional Functionalities
 8.1. Posts must contain fields for unique object attributes, such as material, size, color, texture, location found, and time period.<br>
