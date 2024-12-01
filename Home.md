@@ -1,4 +1,4 @@
-Welcome to the SWE573 wiki!
+# Welcome to the SWE573 wiki!
 
 Welcome to the SWE 573 Software Development Practice Wiki! This wiki is your guide to the topics, tools, and resources covered throughout the course. Explore weekly content, deepen your understanding, and track the courses progress as you navigate through the class materials.
 
