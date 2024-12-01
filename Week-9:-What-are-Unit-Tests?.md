@@ -24,7 +24,7 @@
 - Put data in the data base.
 
 # Weekly mission for W10
-Implement Unit Tests
+[Implement Unit Tests](https://github.com/bilgeswe/SWE573/wiki/Week-10:-Crucial-Pieces#weekly-mission-for-w10)<br/>
 
 ## Issues Created/Updated
 [Implement Mystery Object Model with Attributes #11](https://github.com/bilgeswe/SWE573/issues/11) <br/>
