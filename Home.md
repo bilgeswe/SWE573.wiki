@@ -20,6 +20,6 @@ Welcome to the SWE 573 Software Development Practice Wiki! This wiki is your gui
 
 # How to Navigate
 Methods to Search for what you need:
-1. Use the table above to see the contents(issues and resources inside them) or weekly course content.
-2. Use the bar next to the page, and once started, you can go From W1-> W2-> W3 at the finished text of each weeks content.
+1. **Recommended:** Use the table above to see the contents(issues and resources inside them) or weekly course content. Go week by week if you want to see all the contents available, or just go to the content of the week, if you just need the knowledge fast!
+2. Use the bar next to the page, and once started, you can go From W1-> W2-> W3 at the finished text of each weeks content. Or you can go to the content -> it's issue or -> to whichever week was this had a deadline to
 3. Freestyle. Or do whatever you want, I can't really tell you what to do 👍   
