@@ -1,5 +1,9 @@
 Welcome to the SWE573 wiki!
 
+Welcome to the SWE 573 Software Development Practice Wiki! This wiki is your guide to the topics, tools, and resources covered throughout the course. Explore weekly content, deepen your understanding, and track the courses progress as you navigate through the class materials.
+
+# Contents & Weekly Table
+
 | Week Number | Week Name | Content |
 |-------------|-----------|--------------|
 | [Week 1](https://github.com/bilgeswe/SWE573/wiki/Week-1:-Introduction) | Introduction |
@@ -12,3 +16,10 @@ Welcome to the SWE573 wiki!
 | [Week 9](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests?) | What are Unit Tests? | [10. Docker & PostgreSQL](https://github.com/bilgeswe/SWE573/wiki/10.-Docker-&-PostgreSQL) |
 | [Week 10](https://github.com/bilgeswe/SWE573/wiki/Week-10:-Crucial-Pieces) | Crucial Pieces | [11. What is Good Software Practice?](https://github.com/bilgeswe/SWE573/wiki/11.-What-is-Good-Software-Practice?) |
 | [Week 11](https://github.com/bilgeswe/SWE573/wiki/Week-11:-What-is-Good-Software-Practice?) | What is Good Software Practice? | [9. Milestones](https://github.com/bilgeswe/SWE573/wiki/9.-Milestones)<br/> [12. To Do Lists](https://github.com/bilgeswe/SWE573/wiki/12.-To-Do-Lists) |
+
+
+# How to Navigate
+Methods to Search for what you need:
+1. Use the table above to see the contents(issues and resources inside them) or weekly course content.
+2. Use the bar next to the page, and once started, you can go From W1-> W2-> W3 at the finished text of each weeks content.
+3. Freestyle. Or do whatever you want, I can't really tell you what to do 👍   
