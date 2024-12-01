@@ -1,6 +1,6 @@
 # Weekly mission from W8
-Finish the requirements that were not implemented.
-
+[Finish the requirements that were not implemented:](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests%3F#weekly-mission-from-w8)
+[-> Issues Created are the solution to this](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests%3F#issues-createdupdated)
 # Course Notes
 ## Managing Development Process
 
