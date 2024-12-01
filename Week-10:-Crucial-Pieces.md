@@ -65,7 +65,8 @@ Condition:
 # Weekly mission for W11
 Implement Unit Tests <br/>
 Create a priority list, give a checklist: what should you pay attention to, what is my intention, where do I see myself <br/>
-Work with expressivity, update attributes accordingly.
+Work with expressivity, update attributes accordingly.<br/>
+Add Milestones to your repository.
 
 ## Issues created
 [Add milestones to your repository #13](https://github.com/bilgeswe/SWE573/issues/13)<br/>
