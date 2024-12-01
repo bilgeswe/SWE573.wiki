@@ -17,7 +17,7 @@ The deployment stages are done in most projects.
 3. Uploading video is supported in one project, while not in others, this is a functional extension. But not a requirement.
 
 # Weekly mission for W9
-Finish the requirements that were not implemented.
+[Finish the requirements that were not implemented.](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests%3F#weekly-mission-from-w8)
 
 ## Issues Created
 [Initial Setups and Database #9](https://github.com/bilgeswe/SWE573/issues/9)
