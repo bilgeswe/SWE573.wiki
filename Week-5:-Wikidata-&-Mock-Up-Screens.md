@@ -1,5 +1,6 @@
 # Weekly mission from W4: 
-[Impement Wikidata for tags](https://github.com/bilgeswe/SWE573/wiki/Week-5:-Wikidata-&-Mock-Up-Screens#weekly-mission-from-w4)
+[Impement Wikidata for tags](https://github.com/bilgeswe/SWE573/wiki/Week-5:-Wikidata-&-Mock-Up-Screens#weekly-mission-from-w4)<br/>
+[Implemented Tags View](https://github.com/bilgeswe/SWE573/wiki/8.-Implemented-Tags)<br/>
 
 # Course Notes
 ## Using WikiData
@@ -12,11 +13,13 @@ In terms of stages, mockups come at roughly the midpoint of the web design proce
 
 A loose design process looks like this:
 
-Ideation
-Wireframing
-Mockup
-Prototyping
-Go live
+1. Ideation
+2. Wireframing
+3. Mockup
+4. Prototyping
+5. Go live
+
+[resource](https://cliquestudios.com/what-is-web-design/)
 
 # Weekly mission for W7
 [Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5) <br/>
