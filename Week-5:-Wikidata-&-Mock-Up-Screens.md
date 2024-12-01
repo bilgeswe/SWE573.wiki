@@ -22,7 +22,7 @@ A loose design process looks like this:
 [resource](https://cliquestudios.com/what-is-web-design/)
 
 # Weekly mission for W7
-[Create First Stage Mock Up Screens<br/>Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)<br/>
+[Create First Stage Mock Up Screens<br/>Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5)<br/>
 note: week 6 is a national holiday
 
 ## Issues Created/Updated
