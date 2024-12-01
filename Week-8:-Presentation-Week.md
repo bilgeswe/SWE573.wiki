@@ -20,4 +20,5 @@ The deployment stages are done in most projects.
 [Finish the requirements that were not implemented.](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests%3F#weekly-mission-from-w8)
 
 ## Issues Created
-[Initial Setups and Database #9](https://github.com/bilgeswe/SWE573/issues/9)
+[Initial Setups and Database #9](https://github.com/bilgeswe/SWE573/issues/9)<br/>
+[Core Models for Forum #10](https://github.com/bilgeswe/SWE573/issues/10) <br/>
