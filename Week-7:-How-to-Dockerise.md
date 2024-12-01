@@ -1,6 +1,6 @@
 # Weekly mission from W5
 ## Create First Stage Mock Up Screens
-[Mock Up Screens (finalized)](https://github.com/bilgeswe/SWE573/wiki/Mock-Up-Screens)<br/>
+[Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/7.-Mock-Up-Screens)<br/>
 [Create First Stage Mock Up Screens](https://github.com/bilgeswe/SWE573/wiki/Week-7:-How-to-Dockerise#weekly-mission-from-w5) <br/>
 
 Mock Up Screen that is implemented this week:
