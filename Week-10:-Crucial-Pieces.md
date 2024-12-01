@@ -1,5 +1,6 @@
 # Weekly mission for W10
-Implement Unit Tests
+[Implement Unit Tests](https://github.com/bilgeswe/SWE573/wiki/Week-10:-Crucial-Pieces#weekly-mission-for-w10)<br/>
+[11. What is Good Software Practice?-Testing](https://github.com/bilgeswe/SWE573/wiki/11.-What-is-Good-Software-Practice%3F#testing)
 
 # Course Notes
 ## Crucial Pieces 
@@ -63,10 +64,7 @@ The weight:
 Condition:
 
 # Weekly mission for W11
-Implement Unit Tests <br/>
-Create a priority list, give a checklist: what should you pay attention to, what is my intention, where do I see myself <br/>
-Work with expressivity, update attributes accordingly.<br/>
-Add Milestones to your repository.
+[Create a priority list, give a checklist: what should you pay attention to, what is my intention, where do I see myself ?](https://github.com/bilgeswe/SWE573/wiki/Week-11.#weekly-mission-from-w10)<br/>
 
 ## Issues created
 [Add milestones to your repository #13](https://github.com/bilgeswe/SWE573/issues/13)<br/>
