@@ -15,7 +15,8 @@ Welcome to the SWE 573 Software Development Practice Wiki! This wiki is your gui
 | 12/11    | [Week 8: Presentation Week](https://github.com/bilgeswe/SWE573/wiki/Week-8:-Presentation-Week)                           |   [Milestone 1](https://github.com/bilgeswe/SWE573/milestone/3)                                                                                                                      |
 | 19/11    | [Week 9: What are Unit Tests?](https://github.com/bilgeswe/SWE573/wiki/Week-9:-What-are-Unit-Tests?)                     | [10. Docker & PostgreSQL](https://github.com/bilgeswe/SWE573/wiki/10.-Docker-&-PostgreSQL)                                                                    |
 | 26/11    | [Week 10: Crucial Pieces](https://github.com/bilgeswe/SWE573/wiki/Week-10:-Crucial-Pieces)                                | [11. What is Good Software Practice?](https://github.com/bilgeswe/SWE573/wiki/11.-What-is-Good-Software-Practice?)                                           |
-| 03/12    | [Week 11.](https://github.com/bilgeswe/SWE573/wiki/Week-11.) | [9. Milestones](https://github.com/bilgeswe/SWE573/wiki/9.-Milestones)<br/> [12. To Do Lists](https://github.com/bilgeswe/SWE573/wiki/12.-To-Do-Lists)        |
+| 03/12    | [Week 11.](https://github.com/bilgeswe/SWE573/wiki/Week-11.) | [9. Milestones](https://github.com/bilgeswe/SWE573/wiki/9.-Milestones)<br/> [12. To Do Lists](https://github.com/bilgeswe/SWE573/wiki/12.-To-Do-Lists)        | [Milestone 2](https://github.com/bilgeswe/SWE573/milestone/1)
+| 10/12    | [Week 12.](https://github.com/bilgeswe/SWE573/wiki/Week-12.) | [Milestone 3](https://github.com/bilgeswe/SWE573/milestone/2)    |
 
 # How to Navigate
 Methods to Search for what you need:
