@@ -27,6 +27,5 @@
 Implement Unit Tests
 
 ## Issues Created/Updated
-[Core Models for Forum #10](https://github.com/bilgeswe/SWE573/issues/10) <br/>
 [Implement Mystery Object Model with Attributes #11](https://github.com/bilgeswe/SWE573/issues/11) <br/>
 [Dockerize your solutions #12](https://github.com/bilgeswe/SWE573/issues/12)
