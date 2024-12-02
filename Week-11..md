@@ -7,3 +7,4 @@
 # Course Notes
 
 # Weekly mission for W12
+https://github.com/bilgeswe/SWE573/wiki/Week-12.#weekly-mission-from-w11
